@@ -1,0 +1,50 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background: #2d6a4f;
+}
+.navbar-brand, .nav-link {
+  color: white !important;
+  font-weight: 600;
+}
+
+/* Hero Section */
+.hero {
+  background: url('https://img1.exportersindia.com/product_images/bc-full/dir_115/3435522/organic-millets-1762979.jpg') center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Cards */
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Footer */
+footer {
+  background: #2d6a4f;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
